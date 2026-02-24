@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<head>
+	<title>CALCULATOR APP</title>
+</head>
+<body>
+	<center>
+		<hr/>
+		<table border="2">
+			<th colspan="2">ALL IN ONE CALCULATOR</th>
+			<tr>
+				<td>ADDITION RESULT</td>
+				<td><span th:text="${sum}"></span></td>
+			</tr>
+			<tr>
+				<td>SUBTRACTION RESULT</td>
+				<td><span th:text="${minus}"></span></td>
+			</tr>
+			<tr>
+				<td>MULTIPLICATION RESULT</td>
+				<td><span th:text="${multiply}"></span></td>
+			</tr>
+			<tr>
+				<td>DIVISION RESULT</td>
+				<td><span th:text="${division}"></span></td>
+			</tr>
+		</table>
+		<hr>
+		<h1>CALCULATOR APP</h1>
+	<form action="http://localhost:9090/api/calculate"method="get">
+		<label>A: </label><input type="text" name="a"/>
+		<label>B: </label><input type="text" name="b"/>
+		<input type="submit" value="CALUCULATE"/>
+	</form>
+	</center>
+</body>
